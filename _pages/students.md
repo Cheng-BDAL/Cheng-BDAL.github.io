@@ -379,8 +379,8 @@ author_profile: true  # 可选，视需要是否显示作者信息
     <td>
       <img loading="lazy" src="https://cheng-bdal.github.io/images/team-optimized/康欣来毕业照2.webp" alt="Xinlai Kang"><br>
       Graduation photo, May 28, 2026<br>
-      Next affiliation: Huawei Central Research Institute<br>
-      Foundation Model Laboratory<br>
+      Next affiliation: Huawei Noah's Ark Lab<br>
+      Foundation Model Department<br>
       <br>
       <br>
     </td>
