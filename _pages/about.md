@@ -288,6 +288,10 @@ Our work is grounded in statistical theory and closely connected to real-world a
 <div class="news-list">
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2026-12</span><span class="news-tag news-tag--papers">Papers</span></div>
+    <p><strong>Statistics and Computing accepts Xiaxue Ouyang’s paper on large-scale feature screening.</strong> Congratulations to Xiaxue! Drawing on multi-armed bandits, the team uses small samples to rule out less promising variables early and focuses computation on the remaining candidates. This lets them detect nonlinear relationships at a much lower computational cost. <a href="https://cheng-bdal.github.io/files/BanditCR.pdf">Read more →</a></p>
+  </article>
+  <article class="news-card">
+    <div class="news-meta"><span class="news-date">2026-12</span><span class="news-tag news-tag--papers">Papers</span></div>
     <p><strong>Three papers accepted to ICLR 2027!</strong> Congratulations to Zhipeng Xiang, Tao Wang, Junyi Lin, Dunyao Xue, and our collaborators! The three papers explore how to compare Gaussian mixtures efficiently, prevent paths from crossing in flow matching, and preserve graph geometry when merging nodes. <a href="https://cheng-bdal.github.io/publications/#publication-year-2027">Read more →</a></p>
   </article>
   <article class="news-card">
@@ -302,10 +306,6 @@ Our work is grounded in statistical theory and closely connected to real-world a
     <div class="news-meta"><span class="news-date">2026-10</span><span class="news-tag news-tag--awards">Awards</span></div>
     <p><strong>Ten students received first-class graduate academic scholarships.</strong> Congratulations to Jun Zhu, Tao Wang, Chengshuo Du, Xiaxue Ouyang, Junyi Lin, Dunyao Xue, Yuzheng Dong, Zhipeng Xiang, Wenhao Jiang, and Yufan Huang for receiving the First-Class Graduate Academic Scholarship from the Institute of Statistics and Big Data (awarded to the top 30% of each cohort)!</p>
   </article>
-  <article class="news-card">
-    <div class="news-meta"><span class="news-date">2026-10</span><span class="news-tag news-tag--awards">Awards</span></div>
-    <p><strong>Xiaxue Ouyang and Peize Wang received CSIAM Student Forum Outstanding Poster Awards.</strong> Congratulations to both students on winning awards at the 10th Student Forum of the China Society for Industrial and Applied Mathematics! The forum selected 13 outstanding posters from presentations by 135 students. Jingyan Bai was also selected to participate and presented a poster. <a href="https://mp.weixin.qq.com/s/PhRMWpL_K2bFUqnZGjzbgA">Read more →</a></p>
-  </article>
 </div>
 
 <div class="news-more">
@@ -315,6 +315,10 @@ Our work is grounded in statistical theory and closely connected to real-world a
 <h3 class="news-year-heading">2026</h3>
 
 <div class="news-list">
+  <article class="news-card">
+    <div class="news-meta"><span class="news-date">2026-10</span><span class="news-tag news-tag--awards">Awards</span></div>
+    <p><strong>Xiaxue Ouyang and Peize Wang received CSIAM Student Forum Outstanding Poster Awards.</strong> Congratulations to both students on winning awards at the 10th Student Forum of the China Society for Industrial and Applied Mathematics! The forum selected 13 outstanding posters from presentations by 135 students. Jingyan Bai was also selected to participate and presented a poster. <a href="https://mp.weixin.qq.com/s/PhRMWpL_K2bFUqnZGjzbgA">Read more →</a></p>
+  </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2026-09</span><span class="news-tag news-tag--projects">Projects</span></div>
     <p><strong>Virtual-cell research wins Young Scientists Fund (Category C) support.</strong> Congratulations to Mengyu Li on receiving funding from the National Natural Science Foundation of China’s Young Scientists Fund (Category C) for “Sequential Sampling and Conditional Generation via Optimal Transport for Virtual Cells.”</p>
