@@ -11,8 +11,8 @@
       title: Dependence and Dimension Reduction
 - id: subsampling
   title: Statistical Subsampling and Scalable Computing
-  question: "With just 96 points, which sample preserves more of the branches?"
-  description: "Random and farthest-point samples each retain 96 points from the same tree."
+  question: "Can 16 out of 480 power readings capture both daily peaks?"
+  description: "Simulated power demand. Both samples use 16 readings and the same kernel regression. Mean absolute errors are relative to the full fit. The random example has median error over 101 draws. The representative sample matches the time distribution by one-dimensional optimal transport."
   topics:
     - id: sampling
       title: Statistical Subsampling
