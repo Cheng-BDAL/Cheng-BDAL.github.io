@@ -1,12 +1,18 @@
 ---
 layout: archive
-title: "Project involving Cheng Meng wins second prize in Beijing’s Higher Education Teaching Achievement Awards"
+title: Teaching Achievement Awards
 permalink: /rewards/teaching-achievements/
 author_profile: true
 ---
 
-Cheng Meng contributed to a project to build a university-wide college system at Renmin University of China (RUC). The project won **second prize in Beijing’s Higher Education Teaching Achievement Awards** in 2026, following RUC’s Special Prize for undergraduate teaching in 2025.
+Cheng Meng was a member of both project teams recognized for the teaching achievements below.
 
-He also contributed to “Big Data Statistics+,” an interdisciplinary graduate education project that won first prize in RUC’s 2025 Teaching Achievement Awards for graduate education.
+<h2 id="undergraduate">Undergraduate education</h2>
+
+The team that developed RUC’s university-wide college system won **second prize in Beijing’s 2026 Higher Education Teaching Achievement Awards** and **the 2025 RUC Special Prize for undergraduate teaching**.
 
 [Read the report on the Beijing awards (in Chinese) ↗](https://mp.weixin.qq.com/s/tblNY71IJZHax3ybNhkG0A)
+
+<h2 id="graduate">Graduate education</h2>
+
+The team behind “Big Data Statistics+,” an interdisciplinary graduate education project, won **first prize for graduate education in RUC’s 2025 Teaching Achievement Awards**.

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Project involving Cheng Meng wins second prize in Beijing’s Higher Education Teaching Achievement Awards"
+title: "Beijing Higher Education Teaching Achievement Award, Second Prize (Cheng Meng, project team member)"
 date: 2026-05-01
 categories: rewards
-permalink: https://cheng-bdal.github.io/rewards/teaching-achievements/
+detail_path: "rewards/teaching-achievements/#undergraduate"
 ---

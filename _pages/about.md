@@ -20,7 +20,7 @@ redirect_from:
     </figcaption>
   </figure>
   <div class="prose" id="about-bdal-ruc">
-    <p>Hi, I’m Cheng Meng, a tenured Associate Professor, Research Professor, and Ph.D. advisor at the School of Statistics and Data Science, Renmin University of China (RUC). I studied mathematics at Tsinghua University and earned my Ph.D. in statistics at the University of Georgia under the supervision of <a href="https://bdalpingio.github.io/">Ping Ma</a> and <a href="https://zhonglabuga.github.io/">Wenxuan Zhong</a>. In 2023, I was one of five recipients worldwide of the ICSA Junior Researcher Award.</p>
+    <p>Hi, I’m Cheng Meng, a tenured Associate Professor, Research Professor, and Ph.D. advisor at the School of Statistics and Data Science, Renmin University of China (RUC). I studied mathematics at Tsinghua University and earned my Ph.D. in statistics at the University of Georgia under the supervision of <a href="https://bdalpingio.github.io/">Ping Ma</a> and <a href="https://zhonglabuga.github.io/">Wenxuan Zhong</a>. In 2023, I was one of five recipients worldwide of the ICSA Junior Researcher Award. In 2026, I was a member of the team that won <a href="https://cheng-bdal.github.io/rewards/teaching-achievements/">second prize</a> in Beijing’s Higher Education Teaching Achievement Awards for our work on RUC’s college system.</p>
   </div>
   <div class="home-paths">
     <a class="path-row" href="https://cheng-bdal.github.io/publications/" aria-label="Research & papers">
@@ -104,6 +104,7 @@ redirect_from:
     gap: 0.72rem;
     margin: 0.2rem 0 1rem;
   }
+  .news-card[id] { scroll-margin-top: 84px; }
   .news-card {
     padding: 0.75rem 0.85rem;
     border: 1px solid #e7e0da;
@@ -299,7 +300,7 @@ redirect_from:
     <div class="news-meta"><span class="news-date">2026-11</span><span class="news-tag news-tag--papers">Papers</span></div>
     <p><strong>JASA accepts Mengyu Li’s paper on resampling in sequential Monte Carlo.</strong> Congratulations to Mengyu! In joint work with Cheng Meng and Jun S. Liu, she developed an optimal transport method that generates new particles during resampling, helping preserve sample diversity when only a few particles are available. JASA published the paper online on December 4, and RUC’s Institute of Statistics and Big Data featured the work on WeChat. <a href="https://mp.weixin.qq.com/s/i6o90r27Pi5Zv-byxiFr7w">Read more →</a></p>
   </article>
-  <article class="news-card">
+  <article class="news-card" id="academic-scholarships-2026">
     <div class="news-meta"><span class="news-date">2026-10</span><span class="news-tag news-tag--awards">Awards</span></div>
     <p><strong>Ten students received first-class graduate academic scholarships.</strong> Congratulations to Jun Zhu, Tao Wang, Chengshuo Du, Xiaxue Ouyang, Junyi Lin, Dunyao Xue, Yuzheng Dong, Zhipeng Xiang, Wenhao Jiang, and Yufan Huang for receiving the First-Class Graduate Academic Scholarship from the Institute of Statistics and Big Data (awarded to the top 30% of each cohort)!</p>
   </article>
@@ -362,7 +363,7 @@ redirect_from:
   </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2026-05</span><span class="news-tag news-tag--projects">Projects</span></div>
-    <p><strong>A teaching innovation project received a Beijing municipal award.</strong> Cheng Meng participated in "Building a New Campus-Wide Academy System to Create a 'Three-Span, Three-Exchange, Three-Learning' Ecosystem for Future Talent Development," which won the Second Prize of the Beijing Higher Education Teaching Achievement Award. <a href="https://mp.weixin.qq.com/s/tblNY71IJZHax3ybNhkG0A">Read more →</a></p>
+    <p><strong>A teaching innovation project received a Beijing municipal award.</strong> Cheng Meng was a member of the project team behind "Building a New Campus-Wide Academy System to Create a 'Three-Span, Three-Exchange, Three-Learning' Ecosystem for Future Talent Development," which won the Second Prize of the Beijing Higher Education Teaching Achievement Award. <a href="https://mp.weixin.qq.com/s/tblNY71IJZHax3ybNhkG0A">Read more →</a></p>
   </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2026-04</span><span class="news-tag news-tag--awards">Awards</span></div>
@@ -425,7 +426,7 @@ redirect_from:
     <div class="news-meta"><span class="news-date">2025-11</span><span class="news-tag news-tag--awards">Awards</span></div>
     <p><strong>Jun Zhu received a doctoral comprehensive scholarship.</strong> Congratulations to Zhu Jun for receiving the Doctoral Student Comprehensive Scholarship (only 4 recipients across the entire institute)!</p>
   </article>
-  <article class="news-card">
+  <article class="news-card" id="academic-scholarships-2025">
     <div class="news-meta"><span class="news-date">2025-10</span><span class="news-tag news-tag--awards">Awards</span></div>
     <p><strong>Seven students received first-class graduate academic scholarships.</strong> Congratulations to Junlie Huang, Jun Zhu, Tao Wang, Xiaxue Ouyang, Junyi Lin, Dunyao Xue, and Zhipeng Xiang for receiving the First-Class Graduate Academic Scholarship from the Institute of Statistics and Big Data (awarded to the top 30% of the class)!</p>
   </article>
@@ -435,11 +436,11 @@ redirect_from:
   </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2025-10</span><span class="news-tag news-tag--projects">Projects</span></div>
-    <p><strong>An undergraduate teaching project won RUC's Special Prize.</strong> Congratulations to Cheng Meng for participating in the project “Building a New Collegiate System for All Students to Foster an Innovative ‘Three Crosses, Three Integrations, and Three Learnings’ Talent Development Ecosystem for the Future”, which won the Special Prize (Undergraduate Category) of the Renmin University of China Teaching Achievement Awards!</p>
+    <p><strong>An undergraduate teaching project won RUC's Special Prize.</strong> Cheng Meng was a member of the project team behind “Building a New Collegiate System for All Students to Foster an Innovative ‘Three Crosses, Three Integrations, and Three Learnings’ Talent Development Ecosystem for the Future”, which won the Special Prize (Undergraduate Category) of the Renmin University of China Teaching Achievement Awards!</p>
   </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2025-10</span><span class="news-tag news-tag--projects">Projects</span></div>
-    <p><strong>A postgraduate teaching project won RUC's First Prize.</strong> Congratulations to Cheng Meng for participating in the project “Construction and Practice of a ‘Big Data Statistics+’ Innovative and Interdisciplinary International Talent Training System”, which won the First Prize (Postgraduate Category) of the Renmin University of China Teaching Achievement Awards!</p>
+    <p><strong>A postgraduate teaching project won RUC's First Prize.</strong> Cheng Meng was a member of the project team behind “Construction and Practice of a ‘Big Data Statistics+’ Innovative and Interdisciplinary International Talent Training System”, which won the First Prize (Postgraduate Category) of the Renmin University of China Teaching Achievement Awards!</p>
   </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2025-09</span><span class="news-tag news-tag--papers">Papers</span></div>
@@ -457,7 +458,7 @@ redirect_from:
     <div class="news-meta"><span class="news-date">2025-08</span><span class="news-tag news-tag--papers">Papers</span></div>
     <p><strong>The active learning algorithm SPOT was accepted by BDMA.</strong> Congratulations to Cheng Meng and co-authors on their paper "SPOT: An Active Learning Algorithm for Efficient Deep Neural Network Training" being accepted by Big Data Mining and Analytics (IF: 13.6)!</p>
   </article>
-  <article class="news-card">
+  <article class="news-card" id="shuimu-scholar-2025">
     <div class="news-meta"><span class="news-date">2025-07</span><span class="news-tag news-tag--awards">Awards</span></div>
     <p><strong>Mengyu Li was selected for Tsinghua University's Shuimu Scholar Program.</strong> Congratulations to Mengyu Li on being selected for Tsinghua University’s “Shuimu Scholar” Program! The “Shuimu Scholar” Program is a key initiative of Tsinghua University aimed at cultivating high-level young talents. Its goal is to foster a group of outstanding young scholars who are dedicated to academic research, innovative in spirit, socially responsible, and equipped with a global vision. The program supports no more than 100 individuals each year.</p>
   </article>
@@ -524,3 +525,18 @@ redirect_from:
 </div>
 </div>
 </div>
+
+<script>
+(() => {
+  function revealLinkedNews() {
+    const card = document.getElementById(location.hash.slice(1));
+    if (!card || !card.matches(".news-card")) return;
+    if (card.closest("#more-news-list[hidden]")) {
+      document.querySelector(".news-more-toggle").click();
+    }
+    card.scrollIntoView({ block: "start" });
+  }
+  window.addEventListener("load", revealLinkedNews);
+  window.addEventListener("hashchange", revealLinkedNews);
+})();
+</script>
