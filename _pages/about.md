@@ -29,7 +29,7 @@ redirect_from:
     </a>
     <a class="path-row" href="https://cheng-bdal.github.io/students/" aria-label="Meet the team">
       <span class="path-label">Meet the team<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.45"><path d="M3 13 13 3M4 3h9v9"/></svg></span>
-      <span class="path-text">At RUC, a group of energetic students and I started the Big Data Analytics Lab (BDAL-RUC). Five students have received comprehensive graduate scholarships, including <strong>three National Scholarship recipients</strong>. Mengyu Li also received the Wu Yuzhang Scholarship, RUC’s highest student honor. In 2025 and 2026, our students earned 17 first-class graduate academic scholarships. They have won Student Paper Awards in consecutive years at the Joint Statistical Meetings (JSM), a major international gathering of statisticians, and multiple Outstanding Poster Awards from the China Society for Industrial and Applied Mathematics (CSIAM).</span>
+      <span class="path-text">At RUC, a group of energetic students and I started the Big Data Analytics Lab (BDAL-RUC). Five students have received comprehensive graduate scholarships, including <strong>three National Scholarship recipients</strong>. One of these students also received the Wu Yuzhang Scholarship, RUC’s highest student honor. In 2025 and 2026, our students earned 17 first-class graduate academic scholarships. They have won Student Paper Awards in consecutive years at the Joint Statistical Meetings (JSM), a major international gathering of statisticians, and multiple Outstanding Poster Awards from the China Society for Industrial and Applied Mathematics (CSIAM).</span>
     </a>
     <a class="path-row" href="https://cheng-bdal.github.io/fundings/" aria-label="Projects">
       <span class="path-label">Projects<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.45"><path d="M3 13 13 3M4 3h9v9"/></svg></span>
@@ -259,6 +259,9 @@ redirect_from:
       padding: 0.08rem 0.34rem;
       font-size: 0.68rem;
     }
+  }
+  @media (max-width: 355px) {
+    #site-nav .masthead__menu-item--lg { padding-right: 0; }
   }
 </style>
 
