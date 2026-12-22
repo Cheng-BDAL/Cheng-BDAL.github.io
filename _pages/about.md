@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-<link rel="stylesheet" href="./assets/css/home-intro.css?v=1">
+<link rel="stylesheet" href="./assets/css/home-intro.css?v=2">
 
 <div class="home-intro" lang="en">
   <figure class="lab-picture">
@@ -19,26 +19,22 @@ redirect_from:
       <span>Big Data Analytics Lab &nbsp; · &nbsp; Renmin University of China</span>
     </figcaption>
   </figure>
-  <div class="bio-heading">
-    <h1 id="about-bdal-ruc">Hi, I’m <em>Cheng Meng</em>.</h1>
-    <div class="bio-role">Tenured Associate Professor, Research Professor, and Ph.D. advisor<br>School of Statistics and Data Science, Renmin University of China</div>
+  <div class="prose" id="about-bdal-ruc">
+    <p>Hi, I’m Cheng Meng, a tenured Associate Professor, Research Professor, and Ph.D. advisor at the School of Statistics and Data Science, Renmin University of China (RUC). I studied mathematics at Tsinghua University and earned my Ph.D. in statistics at the University of Georgia under the supervision of <a href="https://bdalpingio.github.io/">Ping Ma</a> and <a href="https://zhonglabuga.github.io/">Wenxuan Zhong</a>. In 2023, I was one of five recipients worldwide of the ICSA Junior Researcher Award.</p>
   </div>
-  <p class="welcome">After joining Renmin University, I started BDAL-RUC with a group of dedicated, energetic students. My main interests are distributional data analysis and optimal transport. I also work on statistical subsampling, scalable computing, statistical machine learning and industrial statistics.</p>
-  <div class="research-example">
-    <h2>How can we give an autumn forest the colors of spring?</h2>
-    <p>The trees stay in place. We treat the colors in each photo as a distribution and use optimal transport to map autumn’s palette to spring’s. <a href="https://cheng-bdal.github.io/publications/#research-map">See the demo<span aria-hidden="true"> ↗</span></a></p>
-  </div>
-  <div class="bio-row">
-    <h2>Background</h2>
-    <p>I studied mathematics at Tsinghua University and earned my Ph.D. in statistics at the University of Georgia. My advisors were <a href="https://bdalpingio.github.io/">Ping Ma</a> and <a href="https://zhonglabuga.github.io/">Wenxuan Zhong</a>, co-directors of the Big Data Analytics Lab. In 2023, I was one of five recipients worldwide of the Junior Researcher Award from the Pan-Asian Committee for Statistical Research.</p>
-  </div>
-  <div class="bio-row">
-    <h2>Our lab</h2>
-    <p>Our students have received the Wu Yuzhang Scholarship, RUC’s highest student honor, as well as JSM Student Paper Awards and National Graduate Scholarships. <a href="https://cheng-bdal.github.io/students/">Meet the team<span aria-hidden="true"> ↗</span></a></p>
-  </div>
-  <div class="bio-row">
-    <h2>Industry</h2>
-    <p>We work with Huawei and other industry partners on chip layout clustering, time series analysis and compression, and lithium plating detection in batteries. Our team has won the <strong>Huawei Spark Award three times</strong>. <a href="https://cheng-bdal.github.io/fundings/">Projects<span aria-hidden="true"> ↗</span></a></p>
+  <div class="home-paths">
+    <a class="path-row" href="https://cheng-bdal.github.io/publications/" aria-label="Research & papers">
+      <span class="path-label">Research & papers<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.45"><path d="M3 13 13 3M4 3h9v9"/></svg></span>
+      <span class="path-text">My main interests are <strong>distributional data analysis and optimal transport</strong>. Two datasets can have the same mean, yet one clusters around the center and the other at both extremes. How far apart are their distributions? Can we estimate that distance from a small sample? I also work on statistical subsampling, scalable computing, statistical machine learning and industrial statistics.</span>
+    </a>
+    <a class="path-row" href="https://cheng-bdal.github.io/students/" aria-label="Meet the team">
+      <span class="path-label">Meet the team<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.45"><path d="M3 13 13 3M4 3h9v9"/></svg></span>
+      <span class="path-text">At RUC, a group of energetic students and I started the Big Data Analytics Lab (BDAL-RUC). Our students have won the Wu Yuzhang Scholarship, RUC’s highest student honor, as well as JSM Student Paper Awards and National Graduate Scholarships. Seven students won Outstanding Poster Awards across three consecutive CSIAM Student Forums from 2024 to 2026.</span>
+    </a>
+    <a class="path-row" href="https://cheng-bdal.github.io/fundings/" aria-label="Projects">
+      <span class="path-label">Projects<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.45"><path d="M3 13 13 3M4 3h9v9"/></svg></span>
+      <span class="path-text">We work with Huawei and other industry partners on chip layout clustering, time series analysis and compression, and lithium plating detection in batteries. Our team has won <strong>four Value Awards and four Encouragement Awards</strong> in Huawei’s Spark Award program. I also received the Huawei Central Research Institute’s 2025 Outstanding Technical Collaboration Project Award.</span>
+    </a>
   </div>
 </div>
 
