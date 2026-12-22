@@ -8,6 +8,7 @@ tldr: "Extends SparSink-style importance sparsification to the computation of Gr
 date: 2022-01-01
 venue: 'JCGS'
 research_line: "subsampling"
+research_topic: "transport"
 research_tags: ["Optimal Transport", "Sparsification"]
 paperurl: 'https://cheng-bdal.github.io/files/Efficient Approximation of.pdf'
 #slidesurl: 'https://cheng-bdal.github.io/files/Efficient Approximation of.pdf'

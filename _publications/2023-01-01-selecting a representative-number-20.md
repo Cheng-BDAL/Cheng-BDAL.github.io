@@ -8,6 +8,7 @@ tldr: "Uses optimal transport to select representative subsamples that improve d
 date: 2023-01-01
 venue: 'JCGS'
 research_line: "subsampling"
+research_topic: "sampling"
 research_tags: ["Representative Subsample", "Optimal Transport"]
 paperurl: 'https://cheng-bdal.github.io/files/Selecting a Representative Subsample.pdf'
 #slidesurl: 'https://cheng-bdal.github.io/files/selecting a representative subsample.pdf'

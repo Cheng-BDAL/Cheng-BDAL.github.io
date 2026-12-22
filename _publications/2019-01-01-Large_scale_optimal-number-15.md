@@ -7,7 +7,8 @@ excerpt: 'Cheng Meng, Yuan Ke, Jingyi Zhang, Mengrui Zhang, Wenxuan Zhong, Ping 
 tldr: "Uses residual-driven projection pursuit directions to build high-dimensional OT map approximations step by step."
 date: 2019-01-01
 venue: 'NeurIPS (top ML conference)'
-research_line: "optimal_transport"
+research_line: "subsampling"
+research_topic: "transport"
 research_tags: ["Optimal Transport", "Projection Pursuit"]
 paperurl: 'https://cheng-bdal.github.io/files/Large-scale optimal.pdf'
 #slidesurl: 'https://cheng-bdal.github.io/files/Large-scale optimal.pdf'

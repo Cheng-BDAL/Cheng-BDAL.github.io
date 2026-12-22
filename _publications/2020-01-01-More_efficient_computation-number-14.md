@@ -8,6 +8,8 @@ tldr: "Uses low-discrepancy space-filling basis selection to accelerate smoothin
 date: 2020-01-01
 venue: 'Biometrika'
 research_line: "subsampling"
+research_topic: "sampling"
+topic_priority: 1
 research_tags: ["Space-Filling", "Smoothing Splines"]
 paperurl: 'https://cheng-bdal.github.io/files/More efficient approximation.pdf'
 #slidesurl: 'https://cheng-bdal.github.io/files/More efficient approximation.pdf'

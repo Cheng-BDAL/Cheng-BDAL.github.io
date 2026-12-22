@@ -7,7 +7,9 @@ excerpt: 'Cheng Meng, Jun Yu, Jingyi Zhang, Ping Ma, Wenxuan Zhong<sup>*</sup>'
 tldr: "Uses OT displacements between class distributions as proxies for recovering sufficient dimension reduction directions."
 date: 2020-01-01
 venue: 'NeurIPS (top ML conference)'
-research_line: "optimal_transport"
+research_line: "distributional"
+research_topic: "dependence"
+topic_priority: 1
 research_tags: ["Optimal Transport", "SDR"]
 paperurl: 'https://cheng-bdal.github.io/files/Sufficient dimension reduction.pdf'
 #slidesurl: 'https://cheng-bdal.github.io/files/Sufficient dimension reduction.pdf'

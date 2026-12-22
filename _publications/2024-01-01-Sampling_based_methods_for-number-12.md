@@ -8,6 +8,7 @@ tldr: "Develops sampling-based solvers for multi-block transport polytopes to re
 date: 2024-01-01
 venue: 'Math. Comp.'
 research_line: "subsampling"
+research_topic: "transport"
 research_tags: ["Transport Polytope", "Sampling"]
 paperurl: 'https://cheng-bdal.github.io/files/Sampling-Based Methods.pdf'
 #slidesurl: 'https://cheng-bdal.github.io/files/Sampling-Based Methods.pdf'

@@ -8,6 +8,7 @@ tldr: "Uses space-filling subsampling to improve robustness and coverage under m
 date: 2021-01-01
 venue: 'JCGS'
 research_line: "subsampling"
+research_topic: "sampling"
 research_tags: ["Subsampling", "Robust Design"]
 paperurl: 'https://cheng-bdal.github.io/files/LowCon.pdf'
 #slidesurl: 'https://cheng-bdal.github.io/files/LowCon.pdf'

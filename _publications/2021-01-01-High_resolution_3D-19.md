@@ -7,7 +7,8 @@ excerpt: 'Shangpeng Sun, Changying Li, Peng W. Chee, Andrew H. Paterson, Cheng M
 tldr: "Applies high-resolution 3D LiDAR to characterize cotton main stalks and nodes."
 date: 2021-01-01
 venue: 'Comput. Electron. Agric.'
-research_line: "other"
+research_line: "learning"
+research_topic: "applications"
 research_tags: ["Agriculture", "3D Sensing"]
 paperurl: 'https://cheng-bdal.github.io/files/High resolution 3D.pdf'
 #slidesurl: 'https://cheng-bdal.github.io/files/High resolution 3D.pdf'

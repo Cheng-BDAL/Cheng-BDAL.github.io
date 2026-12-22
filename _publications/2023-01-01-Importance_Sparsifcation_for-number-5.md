@@ -8,6 +8,8 @@ tldr: "Derives computable sampling upper bounds from OT structure to sparsify pa
 date: 2023-01-01
 venue: 'JMLR'
 research_line: "subsampling"
+research_topic: "transport"
+topic_priority: 1
 research_tags: ["Optimal Transport", "Sparsification"]
 paperurl: 'https://cheng-bdal.github.io/files/Importance Sparsification for.pdf'
 #slidesurl: 'https://cheng-bdal.github.io/files/Importance Sparsification for.pdf'

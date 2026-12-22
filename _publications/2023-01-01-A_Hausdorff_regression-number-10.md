@@ -7,7 +7,8 @@ excerpt: '<a href="https://kxlkxl1999.github.io/">Xinlai Kang</a>, <a href="http
 tldr: "Builds a Hausdorff regression framework for interval-valued privacy data."
 date: 2023-01-01
 venue: 'IEEE SPL'
-research_line: "other"
+research_line: "distributional"
+research_topic: "modeling"
 research_tags: ["Random Objects", "Privacy"]
 paperurl: 'https://cheng-bdal.github.io/files/A Hausdorff Regression.pdf'
 #slidesurl: 'https://cheng-bdal.github.io/files/A Hausdorff Regression.pdf'

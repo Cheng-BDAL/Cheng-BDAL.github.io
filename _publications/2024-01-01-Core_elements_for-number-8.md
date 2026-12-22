@@ -8,6 +8,8 @@ tldr: "Moves subsampling from rows to matrix elements and rewrites the estimator
 date: 2024-01-01
 venue: 'Stat. Comput.'
 research_line: "subsampling"
+research_topic: "sampling"
+topic_priority: 2
 research_tags: ["Core-Elements", "Least Squares"]
 paperurl: 'https://cheng-bdal.github.io/files/Core-Elements for.pdf'
 #slidesurl: 'https://cheng-bdal.github.io/files/Core-Elements for.pdf'

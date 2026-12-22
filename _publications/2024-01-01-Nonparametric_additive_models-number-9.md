@@ -8,6 +8,7 @@ tldr: "Extends element-level sparsification to billion-scale additive models wit
 date: 2024-01-01
 venue: 'JCGS'
 research_line: "subsampling"
+research_topic: "sampling"
 research_tags: ["Core-Elements", "Additive Models"]
 paperurl: 'https://cheng-bdal.github.io/files/Nonparametric Additive Models.pdf'
 #slidesurl: 'https://cheng-bdal.github.io/files/Nonparametric Additive Models.pdf'

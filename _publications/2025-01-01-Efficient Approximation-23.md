@@ -7,7 +7,8 @@ excerpt: '<a href="https://junlie22.github.io/">Junlie Huang</a>, <a href="https
 tldr: "Uses two-dimensional autoregressive structure to approximate leverage scores for efficient image anomaly detection."
 date: 2025-01-01
 venue: 'JCGS'
-research_line: "applications_ai"
+research_line: "subsampling"
+research_topic: "sampling"
 research_tags: ["Leverage Scores", "Image Anomaly"]
 paperurl: 'https://cheng-bdal.github.io/files/Leverage score.pdf'
 #slidesurl: 'https://cheng-bdal.github.io/files/Sampling-Based Methods.pdf'

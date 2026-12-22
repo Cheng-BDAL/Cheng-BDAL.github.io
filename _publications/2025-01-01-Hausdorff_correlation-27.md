@@ -7,7 +7,8 @@ excerpt: '<a href="https://kxlkxl1999.github.io/">Xinlai Kang</a>, <a href="http
 tldr: "Constructs correlation measures for interval-valued random objects as a geometric dependence-analysis tool."
 date: 2025-01-01
 venue: 'Stat. Comput.'
-research_line: "other"
+research_line: "distributional"
+research_topic: "modeling"
 research_tags: ["Random Objects", "Dependence"]
 paperurl: 'https://cheng-bdal.github.io/files/Hausdorff_correlation.pdf'
 #slidesurl: 'https://cheng-bdal.github.io/files/Sampling-Based Methods.pdf'

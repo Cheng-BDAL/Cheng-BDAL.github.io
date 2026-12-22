@@ -7,7 +7,8 @@ excerpt: '<a href="https://junyilin559.github.io/">Junyi Lin</a>, <a href="https
 tldr: "Constructs information-preserving rigid-motion invariant representations for low-cost transport metrics."
 date: 2026-02-09
 venue: 'ICLR (top ML conference)'
-research_line: "optimal_transport"
+research_line: "distributional"
+research_topic: "geometry"
 research_tags: ["Invariant Metric", "Optimal Transport"]
 paperurl: 'https://cheng-bdal.github.io/files/ICLR_SEINT.pdf'
 #slidesurl: 'https://cheng-bdal.github.io/files/Sampling-Based Methods.pdf'
