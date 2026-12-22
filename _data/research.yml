@@ -1,6 +1,6 @@
 - id: distributional
   title: Distributional Data Analysis and Optimal Transport
-  question: "Can optimal transport give an autumn forest the color palette of spring?"
+  caption: "Color transfer"
   description: "Optimal transport shifts the autumn palette toward the spring colors while keeping pixel locations fixed."
   topics:
     - id: geometry
@@ -11,7 +11,7 @@
       title: Dependence and Dimension Reduction
 - id: subsampling
   title: Statistical Subsampling and Scalable Computing
-  question: "Can 16 out of 480 power readings capture both daily peaks?"
+  caption: "16 of 480 power readings"
   description: "Simulated power demand. Both samples use 16 readings and the same kernel regression. Mean absolute errors are relative to the full fit. The random example has median error over 101 draws. The representative sample matches the time distribution by one-dimensional optimal transport."
   topics:
     - id: sampling
@@ -22,7 +22,7 @@
       title: Adaptive Sampling and Screening
 - id: learning
   title: Statistical Machine Learning
-  question: "How can a language model suggest three likely but distinct next words?"
+  caption: "Next-word selection"
   description: "Probability alone selects three words for laughter. Accounting for diversity adds thunder and footsteps."
   topics:
     - id: pruning
