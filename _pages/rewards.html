@@ -394,6 +394,10 @@ author_profile: true
       {% assign award_tag = "Industry" %}
       {% assign award_tag_class = "award-tag--projects" %}
       {% assign award_year = "Multiple" %}
+    {% elsif title_down contains "teaching achievement" %}
+      {% assign award_tag = "Teaching" %}
+      {% assign award_tag_class = "award-tag--media" %}
+      {% assign award_year = post.date | date: "%Y" %}
     {% elsif title_down contains "huawei" %}
       {% assign award_tag = "Industry" %}
       {% assign award_tag_class = "award-tag--projects" %}
