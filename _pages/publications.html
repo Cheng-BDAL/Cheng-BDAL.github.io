@@ -5,8 +5,8 @@ permalink: /publications/
 author_profile: true
 ---
 
-<link rel="stylesheet" href="../assets/css/publications.css">
-<script defer src="../assets/js/research-demos.js"></script>
+<link rel="stylesheet" href="../assets/css/publications.css?v=2">
+<script defer src="../assets/js/research-demos.js?v=2"></script>
 
 {% assign publications = site.publications | sort: "date" | reverse %}
 <div class="research-page" lang="en">
@@ -14,32 +14,45 @@ author_profile: true
   <h1>Research and Publications</h1>
   <nav class="publication-toolbar" aria-label="Publication navigation">
     <a href="#publication-topics">By topic</a>
+    <a href="#line-review">Surveys</a>
     <a href="#publication-years">By year</a>
     <a href="https://scholar.google.com/citations?user=2WsrETAAAAAJ&amp;hl=en">Google Scholar ↗</a>
   </nav>
+  <p class="research-overview">Our work centers on <strong>distributional data analysis</strong>. We use optimal transport to compare distributions and study how a small sample can preserve the statistical features of a large dataset. We also apply these ideas to training language models and generating text. Our papers have appeared in JASA, Biometrika, JMLR and IEEE TPAMI, and at NeurIPS, ICML and ICLR.</p>
   <div class="research-snapshot">
-    <div class="research-stat"><strong>{{ publications.size }}</strong><span>Publications listed</span></div>
-    <div class="research-stat"><strong>1 / 4 / 16</strong><span>RUC A+ / A / A- journals</span></div>
+    <div class="research-stat"><strong>{{ publications.size }}</strong><span>Total publications</span></div>
+    <div class="research-stat"><strong>1 / 4 / 16</strong><span>RUC A+ / A / A− journal papers</span></div>
     <div class="research-stat"><strong>11</strong><span>CCF A-ranked conference papers</span></div>
   </div>
 </header>
+
+<nav class="research-index" aria-label="Papers by topic">
+  {% for area in site.data.research %}
+    {% if area.topics %}
+      <section>
+        <h2><a href="#line-{{ area.id }}"><span>0{{ forloop.index }}</span> {{ area.title }}</a></h2>
+        <ul>
+          {% for topic in area.topics %}
+            <li><a href="#topic-{{ topic.id }}">{{ topic.title }}</a></li>
+          {% endfor %}
+        </ul>
+      </section>
+    {% endif %}
+  {% endfor %}
+</nav>
 
 <div class="research-map">
   {% for area in site.data.research %}
     {% if area.topics %}
       <section class="research-demo" data-demo="{{ area.id }}">
-        <h2><a href="#line-{{ area.id }}">{{ area.title }} <span aria-hidden="true">↓</span></a></h2>
-        <p>{{ area.question }}</p>
-        <div class="demo-chart" role="img" aria-live="polite"></div>
-        <div class="demo-controls" role="group" aria-label="{{ area.title }}" hidden>
-          {% for mode in area.modes %}<button type="button">{{ mode }}</button>{% endfor %}
-        </div>
+        <p><span>0{{ forloop.index }}</span> {{ area.question }}</p>
+        <div class="demo-chart" role="img" aria-label="{{ area.description }}"></div>
       </section>
     {% endif %}
   {% endfor %}
 </div>
 <div class="research-note">
-  <span>Use the buttons to compare methods on illustrative data.</span>
+  <span>Animations use illustrative examples. <button type="button" class="motion-control" hidden></button></span>
   <span>† Co-first authors　* Corresponding authors</span>
 </div>
 

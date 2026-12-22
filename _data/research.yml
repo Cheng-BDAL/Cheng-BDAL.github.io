@@ -1,7 +1,7 @@
 - id: distributional
   title: Distributional Data Analysis and Optimal Transport
-  question: "Two groups commute 30 minutes on average. How do their trips differ?"
-  modes: ["Distributions", "Transport"]
+  question: "Can optimal transport give an autumn forest the color palette of spring?"
+  description: "Optimal transport shifts the autumn palette toward the spring colors while keeping pixel locations fixed."
   topics:
     - id: geometry
       title: Distributional Geometry and Metrics
@@ -11,8 +11,8 @@
       title: Dependence and Dimension Reduction
 - id: subsampling
   title: Statistical Subsampling and Scalable Computing
-  question: "How can we sample 16 of 256 points to cover the whole region?"
-  modes: ["Random", "Space-filling"]
+  question: "With just 96 points, which sample preserves more of the branches?"
+  description: "Random and farthest-point samples each retain 96 points from the same tree."
   topics:
     - id: sampling
       title: Statistical Subsampling
@@ -23,7 +23,7 @@
 - id: learning
   title: Statistical Machine Learning
   question: "How can a language model suggest three likely but distinct next words?"
-  modes: ["Probability", "With diversity"]
+  description: "Probability alone selects three words for laughter. Accounting for diversity adds thunder and footsteps."
   topics:
     - id: pruning
       title: Data Selection and Model Pruning
