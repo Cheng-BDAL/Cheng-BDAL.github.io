@@ -29,11 +29,11 @@ redirect_from:
     </a>
     <a class="path-row" href="https://cheng-bdal.github.io/students/" aria-label="Meet the team">
       <span class="path-label">Meet the team<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.45"><path d="M3 13 13 3M4 3h9v9"/></svg></span>
-      <span class="path-text">At RUC, a group of energetic students and I started the Big Data Analytics Lab (BDAL-RUC). Our students have won the Wu Yuzhang Scholarship, RUC’s highest student honor, as well as JSM Student Paper Awards and National Graduate Scholarships. Seven students won Outstanding Poster Awards across three consecutive CSIAM Student Forums from 2024 to 2026.</span>
+      <span class="path-text">At RUC, a group of energetic students and I started the Big Data Analytics Lab (BDAL-RUC). Five students have received comprehensive graduate scholarships, including <strong>three National Scholarship recipients</strong>. Mengyu Li also received the Wu Yuzhang Scholarship, RUC’s highest student honor. In 2025 and 2026, our students earned 17 first-class graduate academic scholarships. They have won Student Paper Awards in consecutive years at the Joint Statistical Meetings (JSM), a major international gathering of statisticians, and multiple Outstanding Poster Awards from the China Society for Industrial and Applied Mathematics (CSIAM).</span>
     </a>
     <a class="path-row" href="https://cheng-bdal.github.io/fundings/" aria-label="Projects">
       <span class="path-label">Projects<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.45"><path d="M3 13 13 3M4 3h9v9"/></svg></span>
-      <span class="path-text">We work with Huawei and other industry partners on chip layout clustering, time series analysis and compression, and lithium plating detection in batteries. Our team has won <strong>four Value Awards and four Encouragement Awards</strong> in Huawei’s Spark Award program. I also received the Huawei Central Research Institute’s 2025 Outstanding Technical Collaboration Project Award.</span>
+      <span class="path-text">Our long-standing collaboration with Huawei focuses on chip layout clustering, time series analysis and compression, and lithium plating detection in batteries. Our team has won <strong>four Value Awards and four Encouragement Awards</strong> in Huawei’s Spark Award program. I also received the Huawei Central Research Institute’s 2025 Outstanding Technical Collaboration Project Award.</span>
     </a>
   </div>
 </div>
