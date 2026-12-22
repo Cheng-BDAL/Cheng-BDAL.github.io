@@ -20,7 +20,7 @@ redirect_from:
     </figcaption>
   </figure>
   <div class="prose" id="about-bdal-ruc">
-    <p>Hi, I’m Cheng Meng, a tenured Associate Professor, Research Professor, and Ph.D. advisor at the School of Statistics and Data Science, Renmin University of China (RUC). I studied mathematics at Tsinghua University and earned my Ph.D. in statistics at the University of Georgia under the supervision of <a href="https://bdalpingio.github.io/">Ping Ma</a> and <a href="https://zhonglabuga.github.io/">Wenxuan Zhong</a>. In 2023, I was one of five recipients worldwide of the ICSA Junior Researcher Award. In 2026, a project I contributed to won <a href="https://cheng-bdal.github.io/rewards/teaching-achievements/">second prize</a> in Beijing’s Higher Education Teaching Achievement Awards.</p>
+    <p>Hi, I’m Cheng Meng, a tenured Associate Professor, Research Professor, and Ph.D. advisor at the School of Statistics and Data Science, Renmin University of China (RUC). I studied mathematics at Tsinghua University and earned my Ph.D. in statistics at the University of Georgia under the supervision of <a href="https://bdalpingio.github.io/">Ping Ma</a> and <a href="https://zhonglabuga.github.io/">Wenxuan Zhong</a>. In 2023, I was one of five recipients worldwide of the ICSA Junior Researcher Award. A project I contributed to won second prize in Beijing’s Higher Education Teaching Achievement Awards.</p>
   </div>
   <div class="home-paths">
     <a class="path-row" href="https://cheng-bdal.github.io/publications/" aria-label="Research & papers">
