@@ -7,35 +7,44 @@ redirect_from:
   - /about.html
 ---
 
-![Photo](../files/实验室合照.jpg)
+<link rel="stylesheet" href="./assets/css/home-intro.css?v=1">
 
-
-About BDAL-RUC
-======
-<div class="profile-intro" markdown="1">
-
-Hi! I’m Cheng Meng, a tenured Associate Professor, Research Professor, and Ph.D. advisor at the School of Statistics and Data Science, Renmin University of China (RUC). My research spans distributional data analysis and optimal transport, statistical subsampling and scalable computing, statistical machine learning, and industrial statistics. I am particularly interested in using the geometry of data to develop computationally efficient methods with statistical guarantees.
-
-I received my B.S. in Mathematics from Tsinghua University and my Ph.D. in Statistics from the University of Georgia. During my doctoral study, I was fortunate to be advised by Prof. <a href="https://bdalpingio.github.io/">Ping Ma</a> and Prof. <a href="https://zhonglabuga.github.io/">Wenxuan Zhong</a>, who co-direct the Big Data Analytics Lab (BDAL) at UGA. After joining RUC, I have been building BDAL-RUC together with a group of talented, sincere, and highly motivated students. In 2023, I was one of five recipients worldwide of the Junior Researcher Award from the Pan-Asian Committee for Statistical Research. Group members have received major honors including the Wu Yuzhang Scholarship (RUC's highest student honor), JSM Student Paper Awards, and National Graduate Scholarships.
-
-We have long collaborated with Huawei and other industry partners on chip layout clustering, time series analysis and compression, and lithium plating detection in batteries. Our team has won the Huawei Spark Award three times for solving industrial research challenges.
-
+<div class="home-intro" lang="en">
+  <figure class="lab-picture">
+    <a href="https://cheng-bdal.github.io/photos/" aria-label="View the lab photo gallery">
+      <img src="/files/实验室合照.jpg" width="2400" height="1585" alt="The BDAL-RUC team">
+    </a>
+    <figcaption>
+      <b>BDAL–RUC</b>
+      <span>Big Data Analytics Lab &nbsp; · &nbsp; Renmin University of China</span>
+    </figcaption>
+  </figure>
+  <div class="bio-heading">
+    <h1 id="about-bdal-ruc">Hi, I’m <em>Cheng Meng</em>.</h1>
+    <div class="bio-role">Tenured Associate Professor, Research Professor, and Ph.D. advisor<br>School of Statistics and Data Science, Renmin University of China</div>
+  </div>
+  <p class="welcome">After joining Renmin University, I started BDAL-RUC with a group of dedicated, energetic students. My main interests are distributional data analysis and optimal transport. I also work on statistical subsampling, scalable computing, statistical machine learning and industrial statistics.</p>
+  <div class="research-example">
+    <h2>How can we give an autumn forest the colors of spring?</h2>
+    <p>The trees stay in place. We treat the colors in each photo as a distribution and use optimal transport to map autumn’s palette to spring’s. <a href="https://cheng-bdal.github.io/publications/#research-map">See the demo<span aria-hidden="true"> ↗</span></a></p>
+  </div>
+  <div class="bio-row">
+    <h2>Background</h2>
+    <p>I studied mathematics at Tsinghua University and earned my Ph.D. in statistics at the University of Georgia. My advisors were <a href="https://bdalpingio.github.io/">Ping Ma</a> and <a href="https://zhonglabuga.github.io/">Wenxuan Zhong</a>, co-directors of the Big Data Analytics Lab. In 2023, I was one of five recipients worldwide of the Junior Researcher Award from the Pan-Asian Committee for Statistical Research.</p>
+  </div>
+  <div class="bio-row">
+    <h2>Our lab</h2>
+    <p>Our students have received the Wu Yuzhang Scholarship, RUC’s highest student honor, as well as JSM Student Paper Awards and National Graduate Scholarships. <a href="https://cheng-bdal.github.io/students/">Meet the team<span aria-hidden="true"> ↗</span></a></p>
+  </div>
+  <div class="bio-row">
+    <h2>Industry</h2>
+    <p>We work with Huawei and other industry partners on chip layout clustering, time series analysis and compression, and lithium plating detection in batteries. Our team has won the <strong>Huawei Spark Award three times</strong>. <a href="https://cheng-bdal.github.io/fundings/">Projects<span aria-hidden="true"> ↗</span></a></p>
+  </div>
 </div>
 
 ## Featured Reports
 
 <style>
-  .page__content > p:first-of-type img {
-    width: 100%;
-    height: auto;
-    border-radius: 6px;
-  }
-  .profile-intro p {
-    margin: 0 0 0.55rem;
-    text-align: justify;
-    line-height: 1.55;
-  }
-
   .page__content > h1,
   .page__content > h2 {
     margin: 1.45rem 0 0.65rem;
@@ -44,9 +53,6 @@ We have long collaborated with Huawei and other industry partners on chip layout
     font-size: 1.35rem;
     line-height: 1.25;
     letter-spacing: 0;
-  }
-  .page__content > h1:first-of-type {
-    margin-top: 0.85rem;
   }
 
   .highlight-grid {
@@ -202,14 +208,6 @@ We have long collaborated with Huawei and other industry partners on chip layout
     font-size: 0.98rem;
   }
   @media (max-width: 720px) {
-    .page__content > p:first-of-type img {
-      max-height: 46vh;
-      object-fit: cover;
-      object-position: center;
-    }
-    .profile-intro p {
-      text-align: left;
-    }
     .page__content > h1,
     .page__content > h2 {
       margin: 1.12rem 0 0.5rem;
