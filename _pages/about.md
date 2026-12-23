@@ -286,15 +286,15 @@ redirect_from:
 <div class="news-list">
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2026-12</span><span class="news-tag news-tag--papers">Papers</span></div>
-    <p><strong>Statistics and Computing accepts Xiaxue Ouyang’s paper on large-scale feature screening.</strong> Congratulations to Xiaxue! Drawing on multi-armed bandits, the team uses small samples to rule out less promising variables early and focuses computation on the remaining candidates. This lets them detect nonlinear relationships at a much lower computational cost. <a href="https://cheng-bdal.github.io/files/BanditCR.pdf">Read more →</a></p>
+    <p><strong>Statistics and Computing accepts Xiaxue Ouyang’s paper on large-scale feature screening.</strong> Congratulations to Xiaxue! Drawing on multi-armed bandits, the team uses small samples to rule out less promising variables early and focuses computation on the remaining candidates. This lets them detect nonlinear relationships at a much lower computational cost.</p>
   </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2026-12</span><span class="news-tag news-tag--papers">Papers</span></div>
-    <p><strong>Three papers accepted to ICLR 2027!</strong> Congratulations to Zhipeng Xiang, Tao Wang, Junyi Lin, Dunyao Xue, and our collaborators! The three papers explore how to compare Gaussian mixtures efficiently, prevent paths from crossing in flow matching, and preserve graph geometry when merging nodes. <a href="https://cheng-bdal.github.io/publications/#publication-year-2027">Read more →</a></p>
+    <p><strong>Three papers accepted to ICLR 2027!</strong> Congratulations to Zhipeng Xiang, Tao Wang, Junyi Lin, Dunyao Xue, and our collaborators! The three papers explore how to compare Gaussian mixtures efficiently, prevent paths from crossing in flow matching, and preserve graph geometry when merging nodes.</p>
   </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2026-12</span><span class="news-tag news-tag--papers">Papers</span></div>
-    <p><strong>Three papers accepted to AAAI 2027!</strong> Congratulations to Chengshuo Du, Dunyao Xue, Xiaxue Ouyang, Xuan Jiang, Jiadi Lv, and our collaborators! The LLM decoding paper by co-first authors Chengshuo Du and Dunyao Xue was selected for an oral presentation. The other two papers explore how to select instruction-tuning data and speed up semi-relaxed optimal transport. <a href="https://cheng-bdal.github.io/files/AAAI2027_SCOT.pdf">Read the oral paper ↗</a></p>
+    <p><strong>Three papers accepted to AAAI 2027!</strong> Congratulations to Chengshuo Du, Dunyao Xue, Xiaxue Ouyang, Xuan Jiang, Jiadi Lv, and our collaborators! The LLM decoding paper by co-first authors Chengshuo Du and Dunyao Xue was selected for an oral presentation. The other two papers explore how to select instruction-tuning data and speed up semi-relaxed optimal transport.</p>
   </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2026-11</span><span class="news-tag news-tag--papers">Papers</span></div>
@@ -379,7 +379,7 @@ redirect_from:
   </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2026-03</span><span class="news-tag news-tag--awards">Awards</span></div>
-    <p><strong>Dunyao Xue was selected for RUC's talent training program.</strong> Congratulations on being selected for the 2025-2026 Renmin University of China "Top Innovative Talents Training Funding Program" (2 awardees institute-wide), marking the team's second such honor after Mengyu Li. <a href="https://cheng-bdal.github.io/images/awards/xue-dunyao-top-innovative-certificate.jpg">Certificate →</a></p>
+    <p><strong>Dunyao Xue was selected for RUC's talent training program.</strong> Congratulations on being selected for the 2025-2026 Renmin University of China "Top Innovative Talents Training Funding Program" (2 awardees institute-wide), marking the team's second such honor after Mengyu Li.</p>
   </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2026-03</span><span class="news-tag news-tag--projects">Projects</span></div>
@@ -468,7 +468,7 @@ redirect_from:
   </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2025-06</span><span class="news-tag news-tag--media">Media</span></div>
-    <p><strong>Statistics outreach appeared across multiple platforms.</strong> Cheng Meng was invited to multiple platforms to introduce the statistics major and share stories from his personal growth journey. <a href="https://www.bilibili.com/video/BV1gZM1zSEKs/?spm_id_from=333.337.search-card.all.click&vd_source=e6527d198967f47b463a38a48f92d812">Read more →</a></p>
+    <p><strong>Statistics outreach appeared across multiple platforms.</strong> Cheng Meng was invited to multiple platforms to introduce the statistics major and share stories from his personal growth journey.</p>
   </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2025-06</span><span class="news-tag news-tag--awards">Awards</span></div>
@@ -520,7 +520,7 @@ redirect_from:
   </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2024-11</span><span class="news-tag news-tag--awards">Awards</span></div>
-    <p><strong>Qiannan Huang received a National Scholarship.</strong> Congratulations! Qiannan Huang has been awarded the National Scholarship for Master's Students in the 2024 Student Award Review! This is BDAL Lab's third National Scholarship, following the 2023 Doctoral National Scholarship awarded to Mengyu Li and the 2021 Master's National Scholarship awarded to Dianjun Lin. <a href="https://cheng-bdal.github.io//images/黄倩楠国奖.jpg">Read more →</a></p>
+    <p><strong>Qiannan Huang received a National Scholarship.</strong> Congratulations! Qiannan Huang has been awarded the National Scholarship for Master's Students in the 2024 Student Award Review! This is BDAL Lab's third National Scholarship, following the 2023 Doctoral National Scholarship awarded to Mengyu Li and the 2021 Master's National Scholarship awarded to Dianjun Lin.</p>
   </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2024-10</span><span class="news-tag news-tag--awards">Awards</span></div>
