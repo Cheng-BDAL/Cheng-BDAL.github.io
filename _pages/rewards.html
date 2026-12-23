@@ -423,7 +423,7 @@ author_profile: true
       </div>
       <div class="award-heading">
         <h2>{{ post.title }}</h2>
-        {% unless title_down contains "spark award" %}
+        {% unless title_down contains "spark award" or post.hide_link %}
           {% if post.detail_path %}
             <a class="award-link" href="{{ base_path }}{{ post.detail_path }}">Read more →</a>
           {% elsif post.permalink %}
