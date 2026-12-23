@@ -294,7 +294,7 @@ redirect_from:
   </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2026-12</span><span class="news-tag news-tag--papers">Papers</span></div>
-    <p><strong>Three papers accepted to AAAI 2027!</strong> Congratulations to Chengshuo Du, Dunyao Xue, Xiaxue Ouyang, Jiadi Lv, and our collaborators! The papers explore optimal transport methods for targeted instruction data selection, reliable and diverse LLM decoding, and efficient semi-relaxed transport computation. <a href="https://cheng-bdal.github.io/publications/#publication-years">Read more →</a></p>
+    <p><strong class="news-emphasis--red">Three papers accepted to AAAI 2027, one selected for an oral presentation!</strong> Congratulations to co-first authors Chengshuo Du and Dunyao Xue and their collaborators! Their paper uses optimal transport to model competition among tokens, balancing reliability and diversity in LLM decoding. The other two papers address targeted instruction data selection and efficient computation of semi-relaxed optimal transport. <a href="https://cheng-bdal.github.io/files/AAAI2027_SCOT.pdf">Read the oral paper ↗</a></p>
   </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2026-11</span><span class="news-tag news-tag--papers">Papers</span></div>
