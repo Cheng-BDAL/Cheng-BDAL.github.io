@@ -294,7 +294,7 @@ redirect_from:
   </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2026-12</span><span class="news-tag news-tag--papers">Papers</span></div>
-    <p><strong>Three papers accepted to AAAI 2027!</strong> Congratulations to Chengshuo Du, Dunyao Xue, Xiaxue Ouyang, Xuan Jiang, Jiadi Lv, and our collaborators! The LLM decoding paper by co-first authors Chengshuo Du and Dunyao Xue was selected for an oral presentation. The other two papers explore how to select instruction-tuning data and speed up semi-relaxed optimal transport.</p>
+    <p><strong>Three papers accepted to AAAI 2027, with our LLM decoding paper selected for an oral presentation!</strong> Congratulations to Chengshuo Du, Dunyao Xue, Xiaxue Ouyang, Xuan Jiang, Jiadi Lv, and our collaborators! The other two papers explore how to select instruction-tuning data and speed up semi-relaxed optimal transport.</p>
   </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2026-11</span><span class="news-tag news-tag--papers">Papers</span></div>
