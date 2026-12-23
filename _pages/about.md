@@ -294,7 +294,7 @@ redirect_from:
   </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2026-12</span><span class="news-tag news-tag--papers">Papers</span></div>
-    <p><strong class="news-emphasis--red">Three papers accepted to AAAI 2027, one selected for an oral presentation!</strong> Congratulations to co-first authors Chengshuo Du and Dunyao Xue and their collaborators! Their paper uses optimal transport to model competition among tokens, balancing reliability and diversity in LLM decoding. The other two papers address targeted instruction data selection and efficient computation of semi-relaxed optimal transport. <a href="https://cheng-bdal.github.io/files/AAAI2027_SCOT.pdf">Read the oral paper ↗</a></p>
+    <p><strong class="news-emphasis--red">Three papers accepted to AAAI 2027, one selected for an oral presentation!</strong> Congratulations to our students and collaborators! In the oral paper, co-first authors Chengshuo Du and Dunyao Xue use optimal transport to model competition among tokens, balancing reliability and diversity in LLM decoding. Chengshuo Du, Meizhi Yu and colleagues study how to select data for targeted instruction tuning. Xiaxue Ouyang, Xuan Jiang, Jiadi Lv and colleagues use a sparse Sinkhorn algorithm to speed up semi-relaxed optimal transport. <a href="https://cheng-bdal.github.io/files/AAAI2027_SCOT.pdf">Read the oral paper ↗</a></p>
   </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2026-11</span><span class="news-tag news-tag--papers">Papers</span></div>
