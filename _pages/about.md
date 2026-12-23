@@ -294,7 +294,7 @@ redirect_from:
   </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2026-12</span><span class="news-tag news-tag--papers">Papers</span></div>
-    <p><strong>Three papers accepted to AAAI 2027!</strong><br>① <strong>LLM decoding (Oral)</strong> · Chengshuo Du and Dunyao Xue (co-first authors)<br>② Instruction data selection · Chengshuo Du et al.<br>③ Sparse Sinkhorn · Xiaxue Ouyang, Xuan Jiang, Jiadi Lv et al. <a href="https://cheng-bdal.github.io/files/AAAI2027_SCOT.pdf">Read the oral paper ↗</a></p>
+    <p><strong>Three papers accepted to AAAI 2027!</strong> Congratulations to Chengshuo Du, Dunyao Xue, Xiaxue Ouyang, Xuan Jiang, Jiadi Lv, and our collaborators! The LLM decoding paper by co-first authors Chengshuo Du and Dunyao Xue was selected for an oral presentation. The other two papers explore how to select instruction-tuning data and speed up semi-relaxed optimal transport. <a href="https://cheng-bdal.github.io/files/AAAI2027_SCOT.pdf">Read the oral paper ↗</a></p>
   </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2026-11</span><span class="news-tag news-tag--papers">Papers</span></div>
