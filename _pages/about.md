@@ -300,9 +300,9 @@ redirect_from:
     <div class="news-meta"><span class="news-date">2026-11</span><span class="news-tag news-tag--papers">Papers</span></div>
     <p><strong>JASA accepts Mengyu Li’s paper on resampling in sequential Monte Carlo.</strong> Congratulations to Mengyu! In joint work with Cheng Meng and Jun S. Liu, she developed an optimal transport method that generates new particles during resampling, helping preserve sample diversity when only a few particles are available. JASA published the paper online on December 4, and RUC’s Institute of Statistics and Big Data featured the work on WeChat. <a href="https://mp.weixin.qq.com/s/i6o90r27Pi5Zv-byxiFr7w">Read more →</a></p>
   </article>
-  <article class="news-card" id="academic-scholarships-2026">
-    <div class="news-meta"><span class="news-date">2026-10</span><span class="news-tag news-tag--awards">Awards</span></div>
-    <p><strong>Ten students received first-class graduate academic scholarships.</strong> Congratulations to Jun Zhu, Tao Wang, Chengshuo Du, Xiaxue Ouyang, Junyi Lin, Dunyao Xue, Yuzheng Dong, Zhipeng Xiang, Wenhao Jiang, and Yufan Huang for receiving the First-Class Graduate Academic Scholarship from the Institute of Statistics and Big Data (awarded to the top 30% of each cohort)!</p>
+  <article class="news-card" id="wenhao-jiang-scholarship-2026">
+    <div class="news-meta"><span class="news-date">2026-11</span><span class="news-tag news-tag--awards">Awards</span></div>
+    <p><strong>Congratulations to Wenhao Jiang on receiving a Comprehensive Graduate Scholarship!</strong> In October, Wenhao also received a First-Class Graduate Academic Scholarship (top 30% of his cohort in the institute).</p>
   </article>
 </div>
 
@@ -313,6 +313,10 @@ redirect_from:
 <h3 class="news-year-heading">2026</h3>
 
 <div class="news-list">
+  <article class="news-card" id="academic-scholarships-2026">
+    <div class="news-meta"><span class="news-date">2026-10</span><span class="news-tag news-tag--awards">Awards</span></div>
+    <p><strong>Ten students received first-class graduate academic scholarships.</strong> Congratulations to Jun Zhu, Tao Wang, Chengshuo Du, Xiaxue Ouyang, Junyi Lin, Dunyao Xue, Yuzheng Dong, Zhipeng Xiang, Wenhao Jiang, and Yufan Huang for receiving the First-Class Graduate Academic Scholarship from the Institute of Statistics and Big Data (awarded to the top 30% of each cohort)!</p>
+  </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2026-10</span><span class="news-tag news-tag--awards">Awards</span></div>
     <p><strong>Xiaxue Ouyang and Peize Wang received CSIAM Student Forum Outstanding Poster Awards.</strong> Congratulations to both students on winning awards at the 10th Student Forum of the China Society for Industrial and Applied Mathematics! The forum selected 13 outstanding posters from presentations by 135 students. Jingyan Bai was also selected to participate and presented a poster. <a href="https://mp.weixin.qq.com/s/PhRMWpL_K2bFUqnZGjzbgA">Read more →</a></p>
