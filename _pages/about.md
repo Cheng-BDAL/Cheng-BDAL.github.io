@@ -302,7 +302,7 @@ redirect_from:
   </article>
   <article class="news-card" id="wenhao-jiang-scholarship-2026">
     <div class="news-meta"><span class="news-date">2026-11</span><span class="news-tag news-tag--awards">Awards</span></div>
-    <p><strong>Congratulations to Wenhao Jiang on receiving a Comprehensive Graduate Scholarship!</strong> In October, Wenhao also received a First-Class Graduate Academic Scholarship (top 30% of his cohort in the institute).</p>
+    <p><strong>Wenhao Jiang received a comprehensive scholarship for master’s students.</strong> Congratulations to Wenhao on receiving this honor in RUC’s 2026 student awards!</p>
   </article>
 </div>
 
