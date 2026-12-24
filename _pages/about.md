@@ -12,7 +12,10 @@ redirect_from:
 <div class="home-intro" lang="en">
   <figure class="lab-picture">
     <a href="https://cheng-bdal.github.io/photos/" aria-label="View the lab photo gallery">
-      <img src="/files/实验室合照.jpg" width="2400" height="1585" alt="The BDAL-RUC team">
+      <picture>
+        <source media="(max-width: 720px)" type="image/webp" srcset="https://cheng-bdal.github.io/images/home/team-768.webp 768w, https://cheng-bdal.github.io/images/home/team-1200.webp 1200w" sizes="94vw">
+        <img fetchpriority="high" src="/files/实验室合照.jpg" width="2400" height="1585" alt="The BDAL-RUC team">
+      </picture>
     </a>
     <figcaption>
       <b>BDAL–RUC</b>
@@ -268,15 +271,24 @@ redirect_from:
 
 <div class="highlight-grid">
   <a href="https://mp.weixin.qq.com/s/jtmVn6od7OL0Z7EPplROpQ">
-    <img loading="lazy" src="https://cheng-bdal.github.io//images/赛道.jpg" alt="Huawei Feature: Cheng Meng's Third Spark Award">
+    <picture>
+      <source media="(max-width: 720px)" type="image/webp" srcset="https://cheng-bdal.github.io/images/home/huawei-320.webp">
+      <img loading="lazy" decoding="async" fetchpriority="low" src="https://cheng-bdal.github.io//images/赛道.jpg" alt="Huawei Feature: Cheng Meng's Third Spark Award">
+    </picture>
     <span>Huawei Feature: Cheng Meng's Third Spark Award →</span>
   </a>
   <a href="https://mp.weixin.qq.com/s/bSx9Vl2pe-LEdYZdeyDGRQ">
-    <img loading="lazy" src="https://cheng-bdal.github.io//images/新生讲话.jpg" alt="RUC Feature: Faculty Speech at the Opening Ceremony">
+    <picture>
+      <source media="(max-width: 720px)" type="image/webp" srcset="https://cheng-bdal.github.io/images/home/opening-320.webp">
+      <img loading="lazy" decoding="async" fetchpriority="low" src="https://cheng-bdal.github.io//images/新生讲话.jpg" alt="RUC Feature: Faculty Speech at the Opening Ceremony">
+    </picture>
     <span>RUC Feature: Faculty Speech at the Opening Ceremony →</span>
   </a>
   <a href="https://mp.weixin.qq.com/s/OQwr1EvCYTcqG4Tm2Yl84Q">
-    <img loading="lazy" src="https://cheng-bdal.github.io//images/清华校友.jpg" alt="Tsinghua Alumni Feature: Cheng Meng's Story">
+    <picture>
+      <source media="(max-width: 720px)" type="image/webp" srcset="https://cheng-bdal.github.io/images/home/alumni-400.webp">
+      <img loading="lazy" decoding="async" fetchpriority="low" src="https://cheng-bdal.github.io//images/清华校友.jpg" alt="Tsinghua Alumni Feature: Cheng Meng's Story">
+    </picture>
     <span>Tsinghua Alumni Feature: Cheng Meng's Story →</span>
   </a>
 </div>
