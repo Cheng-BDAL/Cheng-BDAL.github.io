@@ -306,7 +306,7 @@ redirect_from:
   </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2026-12</span><span class="news-tag news-tag--papers">Papers</span></div>
-    <p><strong>Three papers accepted to AAAI 2027, with our LLM decoding paper selected for an oral presentation!</strong> Congratulations to Chengshuo Du, Dunyao Xue, Xiaxue Ouyang, Xuan Jiang, Jiadi Lv, and our collaborators! The other two papers explore how to select instruction-tuning data and speed up semi-relaxed optimal transport.</p>
+    <p><strong>Three papers accepted to AAAI 2027, with our LLM decoding paper selected for an oral presentation!</strong> Congratulations to Chengshuo Du, Dunyao Xue, Xiaxue Ouyang, Xuan Jiang, Jiadi Lv, and our collaborators! The three papers focus on LLM decoding, instruction-tuning data selection, and faster semi-relaxed optimal transport. Synced (机器之心) featured SCOT, our paper on LLM decoding. <a href="https://mp.weixin.qq.com/s/BL-7qrceE0rRrTmaWT48sw">Read more →</a></p>
   </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2026-11</span><span class="news-tag news-tag--papers">Papers</span></div>
